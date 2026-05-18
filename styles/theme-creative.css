@@ -1,0 +1,88 @@
+/* ══════════════════════════════════════════════════
+   theme-creative.css — Thème 3 : Créatif
+   Couleurs vives · Style éditorial · Contraste fort
+   Pour activer : <link rel="stylesheet" href="styles/theme-creative.css">
+══════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Epilogue:wght@300;400;500&display=swap');
+
+:root {
+  --bg:           #fffbf0;
+  --text:         #1a1a2e;
+  --text-muted:   #5a5a7a;
+  --border:       #e8e0d0;
+  --accent:       #ff3d5a;
+  --accent-light: rgba(255,61,90,.1);
+  --accent-vivid: #ff1a38;
+  --btn-text:     #fffbf0;
+  --shadow:       rgba(255,61,90,.2);
+
+  --card-bg:       #ffffff;
+  --card-shadow:   4px 4px 0 #1a1a2e;
+  --header-bg:     rgba(255,251,240,.92);
+  --hero-bg:       #1a1a2e;
+  --hero-overlay:  none;
+  --timeline-line: #ff3d5a;
+
+  --font-heading: 'Syne', system-ui, sans-serif;
+  --font-body:    'Epilogue', system-ui, sans-serif;
+}
+
+/* ── Style néo-brutaliste : bordures nettes, ombres décalées ── */
+.card {
+  border: 2px solid #1a1a2e;
+  border-radius: 4px;
+  box-shadow: var(--card-shadow);
+  transition: transform .15s, box-shadow .15s;
+}
+.card:hover {
+  transform: translate(-3px, -3px);
+  box-shadow: 7px 7px 0 #1a1a2e;
+}
+
+.tl-card {
+  border: 2px solid #1a1a2e;
+  border-radius: 4px;
+  box-shadow: 3px 3px 0 #1a1a2e;
+}
+.tl-card:hover {
+  transform: translate(-2px, -5px);
+  box-shadow: 5px 5px 0 #1a1a2e;
+}
+.tl-current { border-color: var(--accent); box-shadow: 3px 3px 0 var(--accent); }
+
+/* Hero : fond sombre avec texte clair */
+.hero { background: #1a1a2e; }
+.hero-eyebrow { color: var(--accent); }
+.hero-title   { color: #fffbf0; }
+.hero-subtitle { color: #a0a0c0; }
+
+/* Bouton brutaliste */
+.btn-primary {
+  background: var(--accent);
+  border: 2px solid #1a1a2e;
+  box-shadow: 3px 3px 0 #1a1a2e;
+}
+.btn-primary:hover { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 #1a1a2e; }
+.btn-secondary { border-color: #fffbf0; color: #fffbf0; }
+
+/* Logo stylisé */
+.logo {
+  font-weight: 800;
+  letter-spacing: -.03em;
+  color: var(--text);
+}
+
+.nav-link.active {
+  background: var(--accent);
+  color: #fffbf0 !important;
+  border-radius: 3px;
+}
+
+/* Barre timeline rouge vive */
+.timeline-arrow { height: 4px; }
+
+/* Tags colorés */
+.card-tag { background: #1a1a2e; color: #fffbf0; border-radius: 2px; }
+
+hr { border: none; border-top: 2px solid #1a1a2e; margin: 2rem 0; }

@@ -1,0 +1,46 @@
+/* ══════════════════════════════════════════════════
+   theme-minimal.css — Thème 1 : Minimaliste
+   Noir · Blanc · Gris · Typographie soignée
+   Pour activer : <link rel="stylesheet" href="styles/theme-minimal.css">
+══════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+  /* Palette */
+  --bg:           #f8f7f5;
+  --text:         #111110;
+  --text-muted:   #6b6b68;
+  --border:       #e2e0db;
+  --accent:       #111110;
+  --accent-light: #ebebeb;
+  --accent-vivid: #333;
+  --btn-text:     #f8f7f5;
+  --shadow:       rgba(0,0,0,.08);
+
+  /* Composants */
+  --card-bg:       #ffffff;
+  --card-shadow:   0 2px 8px rgba(0,0,0,.06);
+  --header-bg:     rgba(248,247,245,.88);
+  --hero-bg:       #f8f7f5;
+  --hero-overlay:  none;
+  --timeline-line: #aaa9a5;
+
+  /* Typo */
+  --font-heading: 'DM Serif Display', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+}
+
+/* Détails spécifiques au thème minimal */
+.logo { letter-spacing: -.01em; }
+
+.tl-card { border-radius: 6px; }
+
+.nav-link.active {
+  background: var(--text);
+  color: var(--bg) !important;
+}
+
+.btn-primary { letter-spacing: .02em; }
+
+hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }

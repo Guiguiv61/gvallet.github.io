@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <!-- 🎨 Changer de thème : theme-minimal.css | theme-modern.css | theme-creative.css -->
+  <link rel="stylesheet" href="styles/theme-minimal.css" />
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">Guillaume Vallet</a>
+      <nav class="site-nav">
+        <a href="index.html" class="nav-link active">Accueil</a>
+        <a href="pages/licence.html" class="nav-link">Licence</a>
+        <a href="pages/master.html" class="nav-link">Master</a>
+        <a href="pages/projets.html" class="nav-link">Projets</a>
+        <a href="pages/pizza.html" class="nav-link">Expériences</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Menu mobile">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Bienvenue sur mon portfolio</p>
+        <h1 class="hero-title">Guillaume Vallet</h1>
+        <p class="hero-subtitle">Je m'appelle VALLET Guillaume, doctorant en deuxième année au sein de l’équipe MINT du laboratoire CRIStAL.
+Je travaille principalement sur des projets liés à la 3D et aux technologies XR (réalité virtuelle, augmentée et mixte), avec un intérêt particulier pour les expériences interactives et immersives. Curieux et passionné par les technologies numériques, j’aime concevoir des solutions mêlant recherche, développement et innovation.</p>
+        <div class="hero-cta">
+          <a href="pages/master.html" class="btn btn-primary">Mon parcours</a>
+          <a href="pages/projets.html" class="btn btn-secondary">Mes projets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════
+         DOUBLE TIMELINE
+         ───────────────────────────────────────────────────
+         Pour ajouter un événement, copier un bloc .tl-item
+         et ajuster --pos (0% = gauche, 100% = droite).
+         L'axe couvre 2019 → 2025 (6 ans).
+         Calcul rapide : --pos = ((année - 2019) / 6) * 100%
+    ═══════════════════════════════════════════════════ -->
+    <section class="timeline-section">
+      <div class="timeline-section-header">
+        <h2>Mon Parcours</h2>
+        <p>Formation &amp; expériences sur une même ligne du temps · 2019 → 2025</p>
+      </div>
+
+      <div class="timeline-wrapper">
+
+        <!-- ──────────────────────────────────────
+             FLÈCHE 1 (haut) : Formation / Diplômes
+        ────────────────────────────────────── -->
+        <div class="timeline top-timeline">
+          <div class="timeline-label">
+            <span class="tl-icon">🎓</span> Formation &amp; Diplômes
+          </div>
+          <div class="timeline-track">
+            <div class="timeline-arrow"></div>
+
+            <!-- 2019 = 0% -->
+            <div class="tl-item above" style="--pos: 4%">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <span class="tl-year">2019</span>
+                <h4>Baccalauréat</h4>
+                <p>Début des études supérieures</p>
+              </div>
+            </div>
+
+            <!-- Licence 2019-2022, milieu 2020-2021 → ~27% -->
+            <div class="tl-item above" style="--pos: 27%">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <span class="tl-year">2019 – 2022</span>
+                <h4>Licence Informatique</h4>
+                <p>UFR Sciences &amp; Techniques, Le Mans<br>Mention <strong>Bien</strong> · Bac+3</p>
+              </div>
+            </div>
+
+            <!-- Projet Nonogramme L3 sem. 2022 → 50% -->
+            <div class="tl-item above" style="--pos: 50%">
+              <div class="tl-dot tl-dot-sm"></div>
+              <div class="tl-card tl-card-sm">
+                <span class="tl-year">2022</span>
+                <h4>Projet Nonogramme</h4>
+                <p>Chef d'équipe · C++ · Agile · Git</p>
+              </div>
+            </div>
+
+            <!-- Master 2022-2024, milieu ~2023 → 67% -->
+            <div class="tl-item above" style="--pos: 67%">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <span class="tl-year">2022 – 2024</span>
+                <h4>Master Informatique RVA</h4>
+                <p>Université de Lille · Villeneuve-d'Ascq<br>Réalité Virtuelle &amp; Augmentée · Bac+5</p>
+              </div>
+            </div>
+
+            <!-- Diplôme Master fin 2024 → 83% -->
+            <div class="tl-item above" style="--pos: 83%">
+              <div class="tl-dot tl-dot-current"></div>
+              <div class="tl-card tl-current">
+                <span class="tl-year">2024 ✦</span>
+                <h4>Diplôme Master obtenu</h4>
+                <p>Ingénierie VR/AR · Vision · IA appliquée</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Séparateur années -->
+        <div class="timeline-divider">
+          <div class="year-markers">
+            <span>2019</span>
+            <span>2020</span>
+            <span>2021</span>
+            <span>2022</span>
+            <span>2023</span>
+            <span>2024</span>
+            <span>2025</span>
+          </div>
+          <div class="divider-line"></div>
+        </div>
+
+        <!-- ──────────────────────────────────────
+             FLÈCHE 2 (bas) : Expériences / Personnel
+        ────────────────────────────────────── -->
+        <div class="timeline bottom-timeline">
+          <div class="timeline-track">
+            <div class="timeline-arrow"></div>
+
+            <!-- Pizza : se termine à 19 ans, soit ~2019 → 4% -->
+            <div class="tl-item below" style="--pos: 4%">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <span class="tl-year">≤ 2019</span>
+                <h4>Camion Pizza familial</h4>
+                <p>8 ans d'expérience (11–19 ans)<br>Vente · Service client · Travail d'équipe</p>
+              </div>
+            </div>
+
+            <!-- PJI — fichier vide, placeholder → ~58% (2022-2023) -->
+            <div class="tl-item below" style="--pos: 58%">
+              <div class="tl-dot tl-dot-dashed"></div>
+              <div class="tl-card tl-placeholder">
+                <span class="tl-year">2022 – 2023</span>
+                <h4>Projet PJI</h4>
+                <p>À compléter</p>
+              </div>
+            </div>
+
+            <!-- Stage fin Master 2024 → 83% -->
+            <div class="tl-item below" style="--pos: 83%">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <span class="tl-year">2024</span>
+                <h4>Stage fin d'études</h4>
+                <p>Soutenance Master · Projet de fin de cursus</p>
+              </div>
+            </div>
+
+          </div>
+          <div class="timeline-label timeline-label-right">
+            Expériences &amp; Personnel <span class="tl-icon">💼</span>
+          </div>
+        </div>
+
+      </div><!-- /.timeline-wrapper -->
+      <p class="timeline-hint">✦ Événement clé &nbsp;·&nbsp; Pointillés = à compléter</p>
+    </section>
+
+    <!-- APERÇU PROJETS -->
+    <section class="projects-preview">
+      <h2>Projets mis en avant</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-tag">C++ · Algorithmique · 2022</div>
+          <h3>Nonogramme</h3>
+          <p>Application complète avec aide progressive, tutoriel, mode pixel art et mode collaboratif. Chef d'équipe d'un groupe de 9, méthode Agile.</p>
+          <a href="pages/projets.html" class="card-link">Voir le détail →</a>
+        </article>
+        <article class="card">
+          <div class="card-tag">VR / AR · 2022–2024</div>
+          <h3>Projets Master RVA</h3>
+          <p>Applications immersives, vision par ordinateur, traitement d'image, IA appliquée. Université de Lille.</p>
+          <a href="pages/master.html" class="card-link">Voir le parcours →</a>
+        </article>
+        <article class="card">
+          <div class="card-tag">Service · Famille</div>
+          <h3>Camion Pizza</h3>
+          <p>8 ans d'expérience en restauration familiale — gestion des priorités, service client, travail en conditions de stress.</p>
+          <a href="pages/pizza.html" class="card-link">Voir la fiche →</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>© 2025 Guillaume Valletz — Master Informatique RVA · Université de Lille</p>
+      <nav class="footer-nav">
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="styles/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+/* ══════════════════════════════════════════════════
+   theme-modern.css — Thème 2 : Moderne
+   Dégradés · Glassmorphism · Couleurs douces
+   Pour activer : <link rel="stylesheet" href="styles/theme-modern.css">
+══════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Lora:ital@0;1&display=swap');
+
+:root {
+  --bg:           #0f0e17;
+  --text:         #fffffe;
+  --text-muted:   #a7a9be;
+  --border:       rgba(255,255,255,.1);
+  --accent:       #7f5af0;
+  --accent-light: rgba(127,90,240,.15);
+  --accent-vivid: #a388f7;
+  --btn-text:     #fffffe;
+  --shadow:       rgba(127,90,240,.25);
+
+  --card-bg:       rgba(255,255,255,.06);
+  --card-shadow:   0 4px 24px rgba(0,0,0,.3);
+  --header-bg:     rgba(15,14,23,.8);
+  --hero-bg:       #0f0e17;
+  --hero-overlay:  radial-gradient(ellipse at 60% 0%, rgba(127,90,240,.18) 0%, transparent 65%);
+  --timeline-line: rgba(127,90,240,.6);
+
+  --font-heading: 'Outfit', system-ui, sans-serif;
+  --font-body:    'Outfit', system-ui, sans-serif;
+}
+
+/* Glassmorphism sur les cartes */
+.tl-card, .card {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Dégradé sur le fond hero */
+.hero {
+  background: radial-gradient(ellipse at 30% 50%, rgba(127,90,240,.2) 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 80%, rgba(43,183,242,.1) 0%, transparent 50%),
+              var(--hero-bg);
+}
+
+/* Bordure subtile d'accentuation */
+.card { border: 1px solid rgba(127,90,240,.25); }
+.tl-current { box-shadow: 0 0 0 1px var(--accent), 0 0 20px rgba(127,90,240,.3); }
+
+/* Logo avec dégradé */
+.logo {
+  background: linear-gradient(135deg, #7f5af0, #2cb9f0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Nav active pill */
+.nav-link.active {
+  background: linear-gradient(135deg, rgba(127,90,240,.3), rgba(44,185,240,.2));
+  color: #a388f7 !important;
+}
+
+/* Bouton primary dégradé */
+.btn-primary {
+  background: linear-gradient(135deg, #7f5af0, #2cb9f0);
+}
+
+hr { border: none; border-top: 1px solid var(--border); margin: 2rem 0; }
